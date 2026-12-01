@@ -1,0 +1,50 @@
+# Gradle & Build Outputs
+.gradle/
+.kotlin/
+build/
+*/build/
+app/build/
+app/release/
+.build-outputs/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+*.hprof
+
+# Android Studio & IDE Files
+*.iml
+.idea/
+!.idea/codeStyles/
+.navigation/
+.DS_Store
+Thumbs.db
+
+# Local Configuration & Private Credentials
+local.properties
+/local.properties
+.env
+.env.*
+!.env.example
+google-services.json
+app/google-services.json
+debug.keystore
+debug.keystore.base64
+my-upload-key.jks
+*.jks
+*.keystore
+*.keystore.base64
+*.p12
+*.pem
+
+# Keep Gradle Wrapper JAR & Config Tracked
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# AI Studio Internal Artifacts
+.aistudio/
